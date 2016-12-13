@@ -14,6 +14,9 @@ Bauhaus needs to be replaced.  But I want to take the good bits and learn from t
   * Plots use "p_" style variables as-is, which make them sometimes-factors and sometimes-numeric
   * Condition names are taken as-is, making it impossible to view both cell-level variance (by giving each it's own name) and get sufficient coverage (by giving multiple cells a shared name) on small datasets
 
+2. Plotting code is not easily accessible - hard-coded into scripts that are simple copied over.
+  * Plotting code should probably exist in an independent library to allow users to re-run / tweak plots as needed
+
 ## Shortcomings of ninja job engine
 
 1. Weak handling of job failures
