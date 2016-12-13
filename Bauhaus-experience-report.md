@@ -11,6 +11,7 @@ Bauhaus needs to be replaced.  But I want to take the good bits and learn from t
 ## Shortcomings of bauhaus design
 
 1. Plotting is inflexible and slightly obtuse
+
 -Condition names are taken as-is, making it impossible to view both cell-level variance (by giving each it's own name) and get sufficient coverage (by giving multiple cells a shared name) on small datasets
 -Plots use "p_" style variables as-is, which make them sometimes-factors and sometimes-numeric
 
