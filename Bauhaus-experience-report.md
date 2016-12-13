@@ -1,3 +1,16 @@
-;; This buffer is for notes you don't want to save, and for Lisp evaluation.
-;; If you want to create a file, visit that file with C-x C-f,
-;; then enter the text in that file's own buffer.
+
+Bauhaus has been an interesting toy but as more people have tried to use it, more shortcomings have become evident.
+
+The python code that constructs the workflows is definitely not beautiful, and could be factored more nicely---that's not the scope of the critique here.  Rather, this is a critique of the fundamental design of the system, and the limitations imposed by using ninja.
+
+## Shortcomings of ninja job engine
+
+1. Weak handling of job failures
+    
+2. Difficulties with "incremental" changes to condition table
+
+3. No ability to "clean"
+
+4. No way to get nice timestamps
+
+
