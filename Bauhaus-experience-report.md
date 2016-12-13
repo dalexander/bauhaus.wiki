@@ -3,6 +3,13 @@ Bauhaus has been an interesting toy but as more people have tried to use it, mor
 
 The python code that constructs the workflows is definitely not beautiful, and could be factored more nicely---that's not the scope of the critique here.  Rather, this is a critique of the fundamental design of the system, and the limitations imposed by using ninja.
 
+Bauhaus needs to be replaced.  But I want to take the good bits and learn from the problems.
+
+
+## Virtues of bauhaus approach
+
+## Shortcomings of bauhaus design
+
 ## Shortcomings of ninja job engine
 
 1. Weak handling of job failures
