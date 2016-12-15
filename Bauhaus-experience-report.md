@@ -30,11 +30,11 @@ Bauhaus needs to be replaced.  But I want to take the good bits and learn from t
 
    We sometimes find ourselves wanting to quit partway through, tweak an option (for example, the SGE queue), and resume.  Ninja, meaning well, sees that the rules have effectively changed and considers this grounds for invalidating and rerunning.  This is generally not what we want.  Snakemake and make don't do this, certainly.
 
-3. No ability to "clean"
+3. **No ability to "clean"**
 
    There's seems to be no in-built notion of "cleanup" in ninja.  This would be a rule I would have to implement.  Arguably this is as it should be, but at this point it'd be nicer to just have a job engine do it for me.
 
-4. No way to get nice timestamps
+4. **No way to get nice timestamps**
 
    It seems there's no way to get timestamps of task start/end, which means we can't easily visualize the pipeline's execution over time.
 
