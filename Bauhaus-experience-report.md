@@ -20,6 +20,12 @@ Bauhaus needs to be replaced.  But I want to take the good bits and learn from t
 ## Shortcomings of ninja job engine
 
 1. Weak handling of job failures
+    If a subtask fails, ninja does nothing to clean up any output the subtask may have produced.  This can leave things in an inconsistent state, where if we attempt to restart the workflow, it will think the subtask completed successfully (based on output file presence), and therefore won't rerun the subtask.  Without this feature, there is a heavy (and unrealistic) burden on the tools to only write the output files at successful completion (using a temporary file in the interim).
+
+    _Good_ workflow engines (snakemake, bpipe...) have a transactional model, where they will automatically delete invalid output files on job failure.
+   
+
+
     
 2. Difficulties with "incremental" changes to condition table
 
