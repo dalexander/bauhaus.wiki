@@ -19,19 +19,22 @@ Bauhaus needs to be replaced.  But I want to take the good bits and learn from t
 
 ## Shortcomings of ninja job engine
 
-1. Weak handling of job failures
+1. **Weak handling of job failures**
 
     If a subtask fails, ninja does nothing to clean up any output the subtask may have produced.  This can leave things in an inconsistent state, where if we attempt to restart the workflow, it will think the subtask completed successfully (based on output file presence), and therefore won't rerun the subtask.  Without this feature, there is a heavy (and unrealistic) burden on the tools to only write the output files at successful completion (using a temporary file in the interim).
 
     _Good_ workflow engines (snakemake, bpipe...) have a transactional model, where they will automatically delete invalid output files on job failure.
    
-
-
     
-2. Difficulties with "incremental" changes to condition table
+2. **Difficulties with "incremental" changes to condition table or workflow**
+
+   We sometimes find ourselves wanting to quit partway through, tweak an option (for example, the SGE queue), and resume.  Ninja, meaning well, sees that the rules have effectively changed and considers this grounds for invalidating and rerunning.  This is generally not what we want.  Snakemake and make don't do this, certainly.
 
 3. No ability to "clean"
 
+   There's seems to be no in-built notion of "cleanup" in ninja.  This would be a rule I would have to implement.  Arguably this is as it should be, but at this point it'd be nicer to just have a job engine do it for me.
+
 4. No way to get nice timestamps
 
+   It seems there's no way to get timestamps of task start/end, which means we can't easily visualize the pipeline's execution over time.
 
