@@ -38,6 +38,6 @@ Bauhaus needs to be replaced.  But I want to take the good bits and learn from t
 
    It seems there's no way to get timestamps of task start/end, which means we can't easily visualize the pipeline's execution over time.  Other workflow engines take this even further---for example Nextflow has a "timeline report", Cromwell has a GANTT view---a powerful visualization.
 
-5. ** No latency wait **
+5. **No latency wait**
 
-In an SGE/NFS environment, it's a bit of a fact of life that job2 might not immediately observe a file created by job1.  To this end, workflow engines tailored to clusters include a native configurable "latency wait" capability.  There's no straightforward way to do that here.
+  In an SGE/NFS environment, it's a bit of a fact of life that job2 might not immediately observe a file created by job1.  To this end, workflow engines tailored to clusters include a native configurable "latency wait" capability.  There's no straightforward way to do that here.
