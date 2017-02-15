@@ -28,7 +28,7 @@ Bauhaus needs to be replaced.  But I want to take the good bits and learn from t
     
 2. **Difficulties with "incremental" changes to condition table or workflow**
 
-   We sometimes find ourselves wanting to quit partway through, tweak an option (for example, the SGE queue), and resume.  Ninja, meaning well, sees that the rules have effectively changed and considers this grounds for invalidating and rerunning.  This is generally not what we want.  Snakemake and make don't do this, certainly.
+   We sometimes find ourselves wanting to quit partway through, tweak an option (for example, the SGE queue), and resume.  Ninja, meaning well, sees that the rules have effectively changed and considers this grounds for invalidating and rerunning.  This is generally not what we want---when we do manual edits to the jobscript, it's usually to fix a failure at step n, and we don't want to rerun previous steps (if we wanted that, we would delete the directory and start over).
 
 3. **No ability to "clean"**
 
